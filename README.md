@@ -26,6 +26,15 @@ npx skills add legba-app/skills -g
 ```
 Pick your agent when prompted, or name it: -a claude-code, -a openclaw, -a hermes-agent. Requires Node.js 22.20 or later.
 
+Claude Code plugin (from inside Claude Code):
+
+```
+/plugin marketplace add legba-app/skills
+/plugin install legba@legba
+```
+
+Then run `/reload-plugins`.
+
 Manual install (Claude Code)
 
 ```
